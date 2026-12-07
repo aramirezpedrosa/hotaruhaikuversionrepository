@@ -2,17 +2,17 @@
   "entities": [
     {
       "id": "revistas",
-      "version": 7,
+      "version": 8,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/revistas.json"
     },
     {
       "id": "antologias",
-      "version": 12,
+      "version": 13,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/antologias.json"
     },
     {
       "id": "coleccionhotarunoyume",
-      "version": 8,
+      "version": 9,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/coleccion_hotaru_no_yume.json"
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "id": "haikumaestro",
-      "version": 10,
+      "version": 11,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/haikumaestro.json"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "id": "classic_authors",
-      "version": 4,
+      "version": 5,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/classic_authors.json"
     },
     {
