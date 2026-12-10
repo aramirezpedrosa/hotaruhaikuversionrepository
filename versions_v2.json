@@ -79,6 +79,11 @@
       "id": "crucigrama",
       "version": 2,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/crucigrama.json"
+    },
+    {
+      "id": "formas_japonesas",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/formas_japonesas.json"
     }
   ]
 }
