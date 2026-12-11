@@ -47,32 +47,32 @@
     },
     {
       "id": "classic_authors",
-      "version": 5,
-      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/classic_authors.json"
+      "version": 6,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/classic_authors.json"
     },
     {
       "id": "wagashi_lessons",
-      "version": 10,
+      "version": 11,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/wagashi_lessons.json"
     },
     {
       "id": "wagashi_examen",
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/wagashi_examen.json"
     },
     {
       "id": "wagashi_badges",
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/wagashi_badges.json"
     },
     {
       "id": "wagashi_frases",
-      "version": 1,
+      "version": 2,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/wagashi_frases.json"
     },
     {
       "id": "wagashi_hotaru",
-      "version": 3,
+      "version": 4,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/wagashi_hotaru.json"
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "id": "formas_japonesas",
-      "version": 4,
+      "version": 5,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/formas_japonesas.json"
     }
   ]
