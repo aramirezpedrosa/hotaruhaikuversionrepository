@@ -2,18 +2,18 @@
   "entities": [
     {
       "id": "revistas",
-      "version": 8,
-      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/revistas.json"
+      "version": 9,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/revistas.json"
     },
     {
       "id": "antologias",
-      "version": 14,
-      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/antologias.json"
+      "version": 15,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/antologias.json"
     },
     {
       "id": "coleccionhotarunoyume",
-      "version": 9,
-      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/coleccion_hotaru_no_yume.json"
+      "version": 10,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/coleccion_hotaru_no_yume.json"
     },
     {
       "id": "kigo",
