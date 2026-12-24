@@ -1,0 +1,89 @@
+{
+  "entities": [
+    {
+      "id": "revistas",
+      "version": 8,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/revistas.json"
+    },
+    {
+      "id": "antologias",
+      "version": 13,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/antologias.json"
+    },
+    {
+      "id": "coleccionhotarunoyume",
+      "version": 9,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/coleccion_hotaru_no_yume.json"
+    },
+    {
+      "id": "kigo",
+      "version": 7,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/kigo_v3.json"
+    },
+    {
+      "id": "haikumaestro",
+      "version": 12,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/haikumaestro.json"
+    },
+    {
+      "id": "consejos",
+      "version": 11,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/consejos.json"
+    },
+    {
+      "id": "mecenas",
+      "version": 6,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/mecenas.json"
+    },
+    {
+      "id": "kigo_translations",
+      "version": 7,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/develop/kigo_translations_v3.json"
+    },
+    {
+      "id": "palabrasreto",
+      "version": 6,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/palabrasreto.json"
+    },
+    {
+      "id": "classic_authors",
+      "version": 6,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/classic_authors.json"
+    },
+    {
+      "id": "wagashi_lessons",
+      "version": 12,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/wagashi_lessons.json"
+    },
+    {
+      "id": "wagashi_examen",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/wagashi_examen.json"
+    },
+    {
+      "id": "wagashi_badges",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/wagashi_badges.json"
+    },
+    {
+      "id": "wagashi_frases",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/wagashi_frases.json"
+    },
+    {
+      "id": "wagashi_hotaru",
+      "version": 4,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/wagashi_hotaru.json"
+    },
+    {
+      "id": "crucigrama",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/crucigrama.json"
+    },
+    {
+      "id": "formas_japonesas",
+      "version": 5,
+      "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/refs/heads/main/formas_japonesas.json"
+    }
+  ]
+}
