@@ -2,17 +2,17 @@
   "entities": [
     {
       "id": "revistas",
-      "version": 8,
+      "version": 9,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/revistas.json"
     },
     {
       "id": "antologias",
-      "version": 14,
+      "version": 15,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/antologias.json"
     },
     {
       "id": "coleccionhotarunoyume",
-      "version": 9,
+      "version": 10,
       "url": "https://raw.githubusercontent.com/aramirezpedrosa/hotaruhaikuversionrepository/main/coleccion_hotaru_no_yume.json"
     },
     {
